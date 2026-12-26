@@ -1,0 +1,13 @@
+<%- include('partials/header') -%>
+
+<h1>Compose</h1>
+
+<form action="/compose" method="post" class="form">
+<p>Title</p>
+<input type="text" name="postTitle">
+<p>Post</p>
+<textarea name="postBody"></textarea>
+<button type="submit">Publish</button>
+</form>
+
+<%- include('partials/footer') -%>
